@@ -1,9 +1,9 @@
 === Contributor Team Matcher ===
-Contributors: gomp
+Contributors: gomp, francescodicandia, celigaroe, peiraisotta
 Tags: contributor, quiz, make wordpress, onboarding, community
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 Requires PHP: 7.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -55,6 +55,9 @@ No. The frontend is written in vanilla JavaScript with no jQuery dependency.
 
 == Changelog ==
 
+= 1.0.8 =
+* Fix: Corrected the text domain passed to `__()` in the Block Editor script (`blocks/contributor-team-matcher-quiz/index.js`) from `contributor-team-matcher` to `find-your-team`, so the block's editor strings match the domain declared in `block.json` and load translations correctly.
+
 = 1.0.7 =
 * Standardised the plugin text domain to `find-your-team` to match the WordPress.org slug.
 * Renamed internal identifiers from the `CTM_` / `ctm_` prefix to `CONTTEMA_` / `conttema_` — constants, class names, include filenames, nonces, and AJAX actions on the PHP side, and the localized data object (`ctmData` to `conttemaData`) on the JavaScript side.
@@ -101,6 +104,9 @@ No. The frontend is written in vanilla JavaScript with no jQuery dependency.
 * Accessible: ARIA labels, keyboard navigation, focus management, `role="radiogroup"` / `role="group"` on answer lists.
 
 == Upgrade Notice ==
+
+= 1.0.8 =
+Fixes the Block Editor text domain so block editor strings are translatable.
 
 = 1.0.7 =
 Standardises the plugin text domain and WordPress.org slug to find-your-team.

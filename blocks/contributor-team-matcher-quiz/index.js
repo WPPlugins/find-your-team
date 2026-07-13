@@ -18,10 +18,10 @@
 					'aria-hidden': 'true',
 				} ),
 				createElement( 'strong', { className: 'ctm-block-placeholder__title' },
-					__( 'Contributor Team Matcher Quiz', 'contributor-team-matcher' )
+					__( 'Contributor Team Matcher Quiz', 'find-your-team' )
 				),
 				createElement( 'p', { className: 'ctm-block-placeholder__description' },
-					__( 'The interactive contributor quiz will be rendered here on the frontend.', 'contributor-team-matcher' )
+					__( 'The interactive contributor quiz will be rendered here on the frontend.', 'find-your-team' )
 				)
 			);
 		},
