@@ -272,22 +272,6 @@ class CONTTEMA_Quiz_Data {
 				),
 			),
 			array(
-				'id'          => 'mobile',
-				'name'        => 'Mobile',
-				'url'         => 'https://make.wordpress.org/mobile/',
-				'description' => 'Develop the official WordPress apps for iOS and Android using Kotlin, Swift, and React Native.',
-				'icon'        => '📱',
-				'tags'        => array(
-					'mobile'     => 5,
-					'swift'      => 5,
-					'kotlin'     => 5,
-					'javascript' => 3,
-					'dev'        => 4,
-					'code'       => 3,
-					'frontend'   => 3,
-				),
-			),
-			array(
 				'id'          => 'accessibility',
 				'name'        => 'Accessibility',
 				'url'         => 'https://make.wordpress.org/accessibility/',

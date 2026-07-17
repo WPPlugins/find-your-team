@@ -7,6 +7,9 @@ class CONTTEMA_Shortcode {
 
 	public static function init() {
 		add_shortcode( 'conttema_quiz', array( __CLASS__, 'render' ) );
+		// Backward-compat aliases for content created with earlier plugin versions.
+		add_shortcode( 'contributor_team_matcher', array( __CLASS__, 'render' ) );
+		add_shortcode( 'find_your_team', array( __CLASS__, 'render' ) );
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'enqueue_assets' ) );
 		add_action( 'wp_ajax_conttema_get_results', array( __CLASS__, 'ajax_get_results' ) );
 		add_action( 'wp_ajax_nopriv_conttema_get_results', array( __CLASS__, 'ajax_get_results' ) );
